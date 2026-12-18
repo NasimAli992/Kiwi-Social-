@@ -5,19 +5,28 @@
   "build": {
     "development": {
       "developmentClient": true,
-      "distribution": "internal"
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://kiwi-social-production.up.railway.app/api"
+      }
     },
     "preview": {
       "android": {
         "buildType": "apk",
         "credentialsSource": "remote"
       },
-      "distribution": "internal"
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://kiwi-social-production.up.railway.app/api"
+      }
     },
     "production": {
       "android": {
         "buildType": "app-bundle",
         "credentialsSource": "remote"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://kiwi-social-production.up.railway.app/api"
       }
     }
   },
